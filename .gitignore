@@ -1,0 +1,35 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+
+# PHP
+vendor/
+.env
+.phpunit.result.cache
+
+# Logs
+logs/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# System files
+*.tmp
+*.swp
+
+# Build
+dist/
+build/
+
+# Mac
+.AppleDouble
+
+# Ignore favicon placeholder if not needed
+assets/images/favicon_placeholder.txt
